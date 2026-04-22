@@ -1,0 +1,4 @@
+google-adk>=0.3.0
+google-cloud-aiplatform>=1.60.0
+PyGithub>=2.3.0
+python-dotenv>=1.0.0
